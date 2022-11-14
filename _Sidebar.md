@@ -4,3 +4,4 @@
 | --- |
 |:family_man_man_boy_boy: [Equipe](https://github.com/NicolasMorettiT/Projeto-2/wiki/Equipe)|
 |:chart_with_upwards_trend: [Casos de Uso](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Casos-de-Uso)|
+|:chart_with_upwards_trend: [Diagrama de Classes](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Classes)|
