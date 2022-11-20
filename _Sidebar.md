@@ -7,3 +7,4 @@
 |:chart_with_upwards_trend: [Diagrama de Classes](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Classes)|
 
 :clipboard: Especificações: 
+* [Especificação | IC001 - Chamar Elevador](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC001-%7C-Chamar-Elevador(bot%C3%A3o))
