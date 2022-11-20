@@ -1,3 +1,4 @@
+Caso de Uso:
 
 || Caso de Uso |
 | --- | --- |
@@ -10,10 +11,14 @@
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 
+Fluxo Principal do Caso de Uso: 
+
 |Fluxo principal|
 | --- |
 |1 - O Usuário Master verifica se o usuário é um controlador. |
 |2 - Se o usuário é um controlador, é controle do elevador é liberado. |
+
+Fluxo Alternativo do Caso de Uso:
 
 |Fluxo Alternativo|
 | --- |
