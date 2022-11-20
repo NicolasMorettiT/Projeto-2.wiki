@@ -1,4 +1,4 @@
 Diagrama de Classes:
 
 
-![Casos de Uso Finalizado-Página-2](https://user-images.githubusercontent.com/99926032/202317202-d05813b3-28a9-4037-a120-8f963089cb0e.jpg)
+![Diagrama de Classe-Página-2 (1)](https://user-images.githubusercontent.com/99926032/202917661-5ed5a694-d98e-49e7-a203-6e328e296fe5.jpg)
