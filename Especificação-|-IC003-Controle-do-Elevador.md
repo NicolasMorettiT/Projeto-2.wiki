@@ -23,5 +23,5 @@ Fluxo Alternativo do Caso de Uso:
 
 |Fluxo Alternativo|
 | --- |
-|1 - O usuário controlador pode controlar o elevador |
-|2 -  O usuário controlador pode não controlar o elevador, pois não foi liberado pelo Usuário Master |
+|1 - O usuário master vai fazer a verificação do usuário para ver se ele tem permissão para realizar o controle |
+|2 - O usuário controlador pode não controlar o elevador, pois não foi liberado pelo Usuário Master |
