@@ -15,16 +15,16 @@ Fluxo Principal do Caso de Uso:
 
 |Fluxo principal|
 | --- |
-|1 - Com o sensor de peso instalado, ele verifica a quantidade de peso|
-|2 - O sistema compara com o peso predeterminado como limite |
-|3 - Retorna se o elevador pode ou não sair de onde esta | 
+|1 - O sensor de peso verifica a quantidade de peso|
+|2 - O sistema compara com o peso pré-determinado como limite |
+|3 - Retorna se o elevador pode ou não sair de onde está | 
 
 Fluxo Alternativo do Caso de Uso:
 |Fluxo Alternativo|
 | --- |
-|1 - O sensor de peso pode não estar instalado no elevador |
-|2 - O sensor de peso pode estar instalado no elevador|
-|3 - O sensor de peso pode não deixar sair do andar em que esta |
-|2 - O sensor de peso pode deixar sair do andar em que esta|
+|1 - Após a verificação de quantidade de peso |
+|2 - O Sistema compara com o peso pré-determinado |
+|3 - O sensor de peso não deixar sair do andar em que está, caso o peso for acima do pré-determinado |
+|4 - Só irá fazer sair do andar, se o peso for abaixo do pré-determinado novamente | 
 
 
