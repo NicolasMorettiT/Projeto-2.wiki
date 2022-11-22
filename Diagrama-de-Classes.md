@@ -1,4 +1,5 @@
 Diagrama de Classes Projeto 2:
 
 
-![Diagrama de Classe-Página-2 (1)](https://user-images.githubusercontent.com/99926032/202917661-5ed5a694-d98e-49e7-a203-6e328e296fe5.jpg)
+![Diagrama de Classe-Página-2](https://user-images.githubusercontent.com/99926032/203441279-6bce9a2a-b505-4854-8d92-10a6d566db89.jpg)
+
