@@ -16,3 +16,4 @@
 * [Especificação | IC006 - Setas Indicadoras de Andar (Sobe ou Desce)](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC006-%7C-Setas-Indicadoras-de-Andar-(Sobe-ou-Desce))
 * [Especificação | IC007 - Reconhecimento Facial por Câmera (Sobe ou Desce)](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC007-%7C-Reconhecimento-Facial-por-C%C3%A2mera)
 * [Especificação | IC008 - Caso de Emergência](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC008-%7C-Caso-de-Emerg%C3%AAncia)
+* [Especificação | IC009 - Número do Andar (Displa)](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC009-%7C-N%C3%BAmero-do-Andar-(Display))
