@@ -25,6 +25,6 @@ Fluxo Alternativo do Caso de Uso:
 |1 - Após a verificação de quantidade de peso |
 |2 - O Sistema compara com o peso pré-determinado |
 |3 - O sensor de peso não deixar sair do andar em que está, caso o peso for acima do pré-determinado |
-|4 - Só irá fazer sair do andar, se o peso for abaixo do pré-determinado novamente | 
+|4 - O elevador só irá fazer sair do andar, quando o peso for abaixo do pré-determinado novamente| 
 
 
