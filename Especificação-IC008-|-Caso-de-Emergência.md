@@ -18,12 +18,12 @@ Fluxo Principal do Caso de Uso:
 |1 - O usuário notifica o sistema com um número de protocolo de emergência |
 |2 - O sistema recebe o protocolo|
 |3 - O sistema compara o protocolo com os protocolos pré-cadastrados|
-|4 - O elevador realiza a ação que está programado para realizar dependendo do protocolo|
+|4 - O elevador realiza a ação que está programado para realizar dependendo do protocolo de emergência |
  
 Fluxo Alternativo do Caso de Uso:
 |Fluxo Alternativo|
 | --- |
 |1 - Após o envio do protocolo pelo usuário controlador |
 |2 - O Sistema compara com os protocolos pré-cadastrados |
-|3 - Se o protocolo não foi cadastrado, o notificara o usuário controlador que não existe esse protocolo |
+|3 - Se o protocolo não foi cadastrado, o notificara o usuário controlador que não existe esse protocolo de emergência  |
 
