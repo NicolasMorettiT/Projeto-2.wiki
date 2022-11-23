@@ -22,6 +22,6 @@ Fluxo Alternativo do Caso de Uso:
 
 |Fluxo Alternativo|
 | --- |
-|1 - O Usuário Master pode liberar para o controle usuário caso ele seja um controlador|
-|2 - O Usuário Master pode não liberar o controle para o usuário caso ele seja um usuário comum|
-|3 - O Usuário Master pode não liberar o controle para o usuário controlador caso já tenha outro controlador utilizando|
+|1 - O Usuário Master verificar se o usuário que quer obter controle do elevador é um controlador|
+|2 - (Opção 1) O Usuário Master pode não liberar o controle para o usuário caso ele seja um usuário comum|
+|3 - (Opção 2) O Usuário Master pode não liberar o controle para o usuário controlador caso já tenha outro controlador utilizando|
