@@ -1,3 +1,4 @@
 Diagrama de Sequências Projeto 2:
 
-![Diagrama de Sequencia](https://user-images.githubusercontent.com/99926032/202923546-b884539a-96ba-42bf-a43f-ec63afb65ecb.jpg)
+
+![Estado_final-Página-2](https://user-images.githubusercontent.com/99926032/203461932-d9819be6-fd42-49f2-be80-fe2ed8efa659.jpg)
