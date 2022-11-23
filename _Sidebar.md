@@ -6,6 +6,9 @@
 |:chart_with_upwards_trend: [Casos de Uso](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Casos-de-Uso)|
 |:chart_with_upwards_trend: [Diagrama de Classes](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Classes)|
 |:chart_with_upwards_trend: [Diagrama de Sequências](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Sequ%C3%AAncias)|
+|:chart_with_upwards_trend: [Diagrama de Estados](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Sequ%C3%AAncias)|
+|:chart_with_upwards_trend: [Diagrama de Componentes](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Sequ%C3%AAncias)|
+|:chart_with_upwards_trend: [Diagrama de Implantação](https://github.com/NicolasMorettiT/Projeto-2/wiki/Diagrama-de-Sequ%C3%AAncias)|
 
 :clipboard: Especificações: 
 * [Especificação | IC001 - Chamar Elevador](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC001-%7C-Chamar-Elevador(bot%C3%A3o))
