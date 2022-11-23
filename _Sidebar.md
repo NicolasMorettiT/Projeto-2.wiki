@@ -14,3 +14,4 @@
 * [Especificação | IC004 - Configurações do Elevador](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC004-%7C-Configura%C3%A7%C3%A3o-do-Elevador)
 * [Especificação | IC005 - Sensor de Peso (Limite)](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC005-%7C-Sensor-de-Peso-(Limite))
 * [Especificação | IC006 - Setas Indicadoras de Andar (Sobe ou Desce)](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC006-%7C-Setas-Indicadoras-de-Andar-(Sobe-ou-Desce))
+* [Especificação | IC007 - Reconhecimento Facial por Câmera (Sobe ou Desce)](https://github.com/NicolasMorettiT/Projeto-2/wiki/Especifica%C3%A7%C3%A3o-IC007-%7C-Reconhecimento-Facial-por-C%C3%A2mera)
