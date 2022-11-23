@@ -7,7 +7,7 @@ Caso de uso:
 | Sumário | O Usuário Controlador notifica o elevador num caso de emergência |
 | Complexidade | Baixa |
 | Pré-Condições | Os protocolos de emergência devem estar configurados no sistema do elevador |
-| Pós-Condições | O elevador irá realizar o que está programado para fazer no sistema (dependendo do protocolo) |
+| Pós-Condições | O elevador irá realizar o que está programado para fazer no sistema (dependendo do protocolo de emergência) |
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 
